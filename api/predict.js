@@ -1,7 +1,7 @@
 // Vercel serverless function: optional AI headcount prediction using Claude.
 // Set ANTHROPIC_API_KEY in Vercel > Project > Settings > Environment Variables.
 // The frontend falls back to its built-in rule engine if this returns an error.
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
+const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-20250514';
 
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
