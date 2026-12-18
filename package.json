@@ -1,0 +1,7 @@
+{
+  "name": "mess-food-saver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI food-waste planner for hostel kitchens",
+  "engines": { "node": ">=18" }
+}
